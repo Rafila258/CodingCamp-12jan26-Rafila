@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Company Profile - Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-current-page="home">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="logo-text">Lumora Tech</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li><a href="profile.html" data-page="profile">Our Profile</a></li>
+          <li><a href="portfolio.html" data-page="portfolio">Portfolio</a></li>
+          <li><a href="#message" data-page="message">Message Us</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <h1 id="welcomeMessage">
+          Hi <span id="userName">Guest</span><br />
+          Welcome To Lumora Tech Company
+        </h1>
+        <p>
+          Lumora Tech is a forward-thinking technology company focused on
+          building innovative digital solutions that empower businesses in the
+          modern era. We combine cutting-edge technology, elegant design, and
+          user-centered approaches to deliver efficient, secure, and impactful
+          products.
+        </p>
+      </div>
+    </section>
+
+    <!-- Our Headquarter Section -->
+    <section class="headquarter">
+      <div class="container">
+        <h2>Our Headquarter</h2>
+        <div class="headquarter-grid">
+          <div class="headquarter-item">
+            <div class="circle-image">
+              <img
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=400&fit=crop"
+                alt="Jakarta Office"
+              />
+            </div>
+            <p>Jakarta</p>
+          </div>
+          <div class="headquarter-item">
+            <div class="circle-image">
+              <img
+                src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=400&h=400&fit=crop"
+                alt="Bandung Office"
+              />
+            </div>
+            <p>Bandung</p>
+          </div>
+          <div class="headquarter-item">
+            <div class="circle-image">
+              <img
+                src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=400&h=400&fit=crop"
+                alt="Surabaya Office"
+              />
+            </div>
+            <p>Surabaya</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Message Us Section -->
+    <section class="message-section" id="message">
+      <div class="container">
+        <h2>Message Us</h2>
+        <div class="message-container">
+          <div class="form-container">
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required />
+                <span class="error-message" id="nameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="birthdate">Tanggal Lahir</label>
+                <input type="date" id="birthdate" name="birthdate" required />
+                <span class="error-message" id="birthdateError"></span>
+              </div>
+
+              <div class="form-group">
+                <label>Jenis Kelamin</label>
+                <div class="radio-group">
+                  <label class="radio-label">
+                    <input
+                      type="radio"
+                      name="gender"
+                      value="Laki-Laki"
+                      required
+                    />
+                    Laki-Laki
+                  </label>
+                  <label class="radio-label">
+                    <input
+                      type="radio"
+                      name="gender"
+                      value="Perempuan"
+                      required
+                    />
+                    Perempuan
+                  </label>
+                </div>
+                <span class="error-message" id="genderError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required />
+                <span class="error-message" id="emailError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" required />
+                <span class="error-message" id="phoneError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" rows="4" required></textarea>
+                <span class="error-message" id="pesanError"></span>
+              </div>
+
+              <button type="submit" class="submit-btn">Submit</button>
+            </form>
+          </div>
+
+          <div class="result-container" id="resultContainer">
+            <h3>Submitted Information</h3>
+            <div id="result" class="result-box">
+              <p>Fill the form and submit to see the results here.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Rafila. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
